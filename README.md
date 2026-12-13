@@ -6,7 +6,7 @@ The project includes model evaluation, image preprocessing, prediction functiona
 
 ## 🚀 Live Demo
 
-**[Try Brain Tumor Classification](https://brain-tumor-classification-cqr3hckhaxygxpxmzkocm2.streamlit.app/)**
+**[Try Brain Tumor Classification]([https://brain-tumor-classification-cqr3hckhaxygxpxmzkocm2.streamlit.app/](https://brain-tumor-classification-kutsnvr7x6emseqmfmwzgw.streamlit.app/))**
 
 Upload a brain MRI image and get a predicted category along with class-wise prediction scores.
 
