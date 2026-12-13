@@ -6,7 +6,7 @@ The project includes model evaluation, image preprocessing, prediction functiona
 
 ## 🚀 Live Demo
 
-**[Try Brain Tumor Classification]([https://brain-tumor-classification-cqr3hckhaxygxpxmzkocm2.streamlit.app/](https://brain-tumor-classification-kutsnvr7x6emseqmfmwzgw.streamlit.app/))**
+**[Try Brain Tumor Classification](https://brain-tumor-classification-kutsnvr7x6emseqmfmwzgw.streamlit.app/)**
 
 Upload a brain MRI image and get a predicted category along with class-wise prediction scores.
 
@@ -37,7 +37,7 @@ The trained model is integrated into a Streamlit application to make predictions
 | Input Channels | RGB (3) |
 | Output Classes | 4 |
 
-The model was evaluated using classification metrics, including precision, recall, F1-score, and confusion matrices.
+The model was evaluated using precision, recall, F1-score, and confusion matrices.
 
 *Note: These results represent performance on the project's test dataset and do not establish clinical accuracy.*
 
@@ -85,9 +85,7 @@ Brain_Tumor_Classification/
 
 ## 📊 Dataset
 
-The project uses a brain MRI dataset containing approximately **7,200 images** across four categories.
-
-Dataset classes:
+The project uses a brain MRI dataset containing approximately **7,200 images** across four categories:
 
 1. Glioma
 2. Meningioma
@@ -110,15 +108,8 @@ cd Brain-Tumor-Classification
 
 ### 2. Install Git LFS
 
-Install Git LFS if it is not already available:
-
 ```bash
 git lfs install
-```
-
-Pull the model file:
-
-```bash
 git lfs pull
 ```
 
@@ -210,5 +201,4 @@ GitHub: [@adityashukla15](https://github.com/adityashukla15)
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!urposes only.
-Not intended for clinical diagnosis.
+⭐ If you find this project interesting, consider giving the repository a star!
